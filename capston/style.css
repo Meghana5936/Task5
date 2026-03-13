@@ -1,0 +1,40 @@
+body{
+font-family: Arial;
+margin:0;
+}
+
+header{
+background:black;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.products{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.card{
+border:1px solid gray;
+padding:10px;
+width:200px;
+text-align:center;
+}
+
+img{
+width:100%;
+}
+
+/* Mobile responsiveness */
+@media(max-width:600px){
+
+.products{
+flex-direction:column;
+align-items:center;
+}
+
+}
